@@ -1,0 +1,10 @@
+# Configurações do IntelliJ
+.idea/
+*.iml
+
+# Arquivos compilados Java
+out/
+*.class
+
+# Arquivos temporários
+*.log
